@@ -29,8 +29,9 @@ cp config.example.toml config.toml   # then set the data locations and output_di
   the EnKF run (`kalman_wind/hcs500`, `kalman_wind/pseudo_j3_s3_cfo_h2b_c2_al_spec`).
 - Sensitivity scores `rmse_list_*.csv` of figure 7: `sensitivity_dir`.
 - The model runs and the scores are in the dataset that accompanies the article
-  (4TU.ResearchData): set `runs_dir` to the dataset folder and `sensitivity_dir`
-  to its `sensitivity/` folder.
+  on 4TU.ResearchData. Its files are zip archives. Unpack them all into one
+  folder, set `runs_dir` to that folder and `sensitivity_dir` to its
+  `sensitivity/` folder.
 - Altimeter significant wave height (Copernicus Marine Service,
   WAVE_GLO_PHY_SWH_L3_NRT_014_001, https://doi.org/10.48670/moi-00179),
   one subfolder per satellite: `altimetry_dir`. Used for figure 8.
