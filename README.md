@@ -49,6 +49,7 @@ src/enkf_paper1/timeseries.py   time series at the output stations
 src/enkf_paper1/spectra.py      one-dimensional spectra at an output station
 src/enkf_paper1/performance.py  scatter plot and RMSE reduction map
 figures/                        one script per figure: figNN_<content>.py
+scripts/make_twin_observations.py  synthetic observations from a truth run (NOOS files)
 pyproject.toml                  package, pinned dependencies, black and ruff settings
 environment.yml                 conda environment of the published figures
 ```
